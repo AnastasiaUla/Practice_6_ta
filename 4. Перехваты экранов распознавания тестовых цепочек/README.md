@@ -2,68 +2,68 @@
 
 Проверка МТ №1 (язык «длина кратна 3», Σ = {a, b}) на 8 цепочках: 5 допускаемых и 3 отвергаемых.
 
-| № | Цепочка | \|w\| | \|w\| mod 3 | Ожидаемый результат | Конечное состояние | Шагов | Скриншот |
-|---|---------|-----|-----------|---------------------|--------------------|-------|----------|
-| 1 | `ε` | 0 | 0 | Accept | q3 | 1 | [01_empty_accept.png](./screens/01_empty_accept.png) |
-| 2 | `aaa` | 3 | 0 | Accept | q3 | 4 | [02_aaa_accept.png](./screens/02_aaa_accept.png) |
-| 3 | `bab` | 3 | 0 | Accept | q3 | 4 | [03_bab_accept.png](./screens/03_bab_accept.png) |
-| 4 | `abbaab` | 6 | 0 | Accept | q3 | 7 | [04_abbaab_accept.png](./screens/04_abbaab_accept.png) |
-| 5 | `bbabaabab` | 9 | 0 | Accept | q3 | 10 | [05_bbabaabab_accept.png](./screens/05_bbabaabab_accept.png) |
-| 6 | `a` | 1 | 1 | Reject | q1 | 1 | [06_a_reject.png](./screens/06_a_reject.png) |
-| 7 | `ab` | 2 | 2 | Reject | q2 | 2 | [07_ab_reject.png](./screens/07_ab_reject.png) |
-| 8 | `abba` | 4 | 1 | Reject | q1 | 4 | [08_abba_reject.png](./screens/08_abba_reject.png) |
+| № | Цепочка | Результат |
+|---|---------|-----------|
+| 1 | `ε` | Accept |
+| 2 | `aaa` | Accept |
+| 3 | `bab` | Accept |
+| 4 | `abbaab` | Accept |
+| 5 | `bbabaabab` | Accept |
+| 6 | `a` | Reject |
+| 7 | `ab` | Reject |
+| 8 | `abba` | Reject |
 
-### 4.1. Цепочка `ε (пустая)` — допускается
+1. Цепочка `ε` — допускается
 
-Длина 0, 0 mod 3 = 0. Ожидается **Accept**, остановка в `q3`, шагов: 1.
+Длина 0, 0 mod 3 = 0.
 
-![Тест 1](./screens/01_empty_accept.png)
+![Тест 1](./screens/1.png)
 
-### 4.2. Цепочка `aaa` — допускается
+2. Цепочка `aaa` — допускается
 
-Длина 3, 3 mod 3 = 0. Ожидается **Accept**, остановка в `q3`, шагов: 4.
+Длина 3, 3 mod 3 = 0. 
 
-![Тест 2](./screens/02_aaa_accept.png)
+![Тест 2](./screens/2.png)
 
-### 4.3. Цепочка `bab` — допускается
+3. Цепочка `bab` — допускается
 
-Длина 3, 3 mod 3 = 0. Ожидается **Accept**, остановка в `q3`, шагов: 4.
+Длина 3, 3 mod 3 = 0. 
 
-![Тест 3](./screens/03_bab_accept.png)
+![Тест 3](./screens/3.png)
 
-### 4.4. Цепочка `abbaab` — допускается
+4. Цепочка `abbaab` — допускается
 
-Длина 6, 6 mod 3 = 0. Ожидается **Accept**, остановка в `q3`, шагов: 7.
+Длина 6, 6 mod 3 = 0.
 
-![Тест 4](./screens/04_abbaab_accept.png)
+![Тест 4](./screens/4.png)
 
-### 4.5. Цепочка `bbabaabab` — допускается
+5. Цепочка `bbabaabab` — допускается
 
-Длина 9, 9 mod 3 = 0. Ожидается **Accept**, остановка в `q3`, шагов: 10.
+Длина 9, 9 mod 3 = 0.
 
-![Тест 5](./screens/05_bbabaabab_accept.png)
+![Тест 5](./screens/5.png)
 
-### 4.6. Цепочка `a` — отвергается
+6. Цепочка `a` — отвергается
 
-Длина 1, 1 mod 3 = 1. Ожидается **Reject**, остановка в `q1`, шагов: 1.
+Длина 1, 1 mod 3 = 1. 
 
 ![Тест 6](./screens/06_a_reject.png)
 
-### 4.7. Цепочка `ab` — отвергается
+7. Цепочка `ab` — отвергается
 
-Длина 2, 2 mod 3 = 2. Ожидается **Reject**, остановка в `q2`, шагов: 2.
+Длина 2, 2 mod 3 = 2.
 
-![Тест 7](./screens/07_ab_reject.png)
+![Тест 7](./screens/7.png)
 
-### 4.8. Цепочка `abba` — отвергается
+8. Цепочка `abba` — отвергается
 
-Длина 4, 4 mod 3 = 1. Ожидается **Reject**, остановка в `q1`, шагов: 4.
+Длина 4, 4 mod 3 = 1. 
 
-![Тест 8](./screens/08_abba_reject.png)
+![Тест 8](./screens/8.png)
 
-### 4.9. Пакетный запуск (Multiple Run)
+9. Пакетный запуск (Multiple Run)
 
-![Multiple Run](./screens/09_multiple_run.png)
+![Multiple Run](./screens/9.png)
 
 Файл модели: [variant3_tm1.jff](../3.%20Полученная%20МТ-распознаватель/variant3_tm1.jff)
 
