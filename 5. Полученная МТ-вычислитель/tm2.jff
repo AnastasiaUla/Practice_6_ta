@@ -1,616 +1,617 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><!--Created with JFLAP 7.1.--><structure>&#13;
-	<type>turing</type>&#13;
-	<automaton>&#13;
-		<!--The list of states.-->&#13;
-		<state id="0" name="q0">&#13;
-			<x>67.0</x>&#13;
-			<y>322.0</y>&#13;
-			<initial/>&#13;
-		</state>&#13;
-		<state id="1" name="q1">&#13;
-			<x>162.0</x>&#13;
-			<y>322.0</y>&#13;
-		</state>&#13;
-		<state id="2" name="q2">&#13;
-			<x>253.0</x>&#13;
-			<y>240.0</y>&#13;
-		</state>&#13;
-		<state id="3" name="q3">&#13;
-			<x>368.0</x>&#13;
-			<y>239.0</y>&#13;
-		</state>&#13;
-		<state id="4" name="q4">&#13;
-			<x>251.0</x>&#13;
-			<y>357.0</y>&#13;
-		</state>&#13;
-		<state id="5" name="q5">&#13;
-			<x>340.0</x>&#13;
-			<y>360.0</y>&#13;
-		</state>&#13;
-		<state id="6" name="q6">&#13;
-			<x>435.0</x>&#13;
-			<y>381.0</y>&#13;
-		</state>&#13;
-		<state id="7" name="q7">&#13;
-			<x>494.0</x>&#13;
-			<y>234.0</y>&#13;
-		</state>&#13;
-		<state id="8" name="q8">&#13;
-			<x>520.0</x>&#13;
-			<y>448.0</y>&#13;
-		</state>&#13;
-		<state id="9" name="q9">&#13;
-			<x>608.0</x>&#13;
-			<y>286.0</y>&#13;
-		</state>&#13;
-		<state id="10" name="q10">&#13;
-			<x>611.0</x>&#13;
-			<y>372.0</y>&#13;
-		</state>&#13;
-		<state id="11" name="q11">&#13;
-			<x>704.0</x>&#13;
-			<y>323.0</y>&#13;
-		</state>&#13;
-		<state id="12" name="q12">&#13;
-			<x>787.0</x>&#13;
-			<y>246.0</y>&#13;
-		</state>&#13;
-		<state id="13" name="q13">&#13;
-			<x>876.0</x>&#13;
-			<y>246.0</y>&#13;
-		</state>&#13;
-		<state id="14" name="q14">&#13;
-			<x>890.0</x>&#13;
-			<y>67.0</y>&#13;
-		</state>&#13;
-		<state id="15" name="q15">&#13;
-			<x>1002.0</x>&#13;
-			<y>103.0</y>&#13;
-		</state>&#13;
-		<state id="16" name="q16">&#13;
-			<x>1047.0</x>&#13;
-			<y>269.0</y>&#13;
-		</state>&#13;
-		<state id="17" name="q17">&#13;
-			<x>794.0</x>&#13;
-			<y>445.0</y>&#13;
-		</state>&#13;
-		<state id="18" name="q18">&#13;
-			<x>931.0</x>&#13;
-			<y>588.0</y>&#13;
-		</state>&#13;
-		<state id="19" name="q19">&#13;
-			<x>895.0</x>&#13;
-			<y>456.0</y>&#13;
-		</state>&#13;
-		<state id="20" name="q20">&#13;
-			<x>985.0</x>&#13;
-			<y>395.0</y>&#13;
-		</state>&#13;
-		<state id="21" name="q21">&#13;
-			<x>1074.0</x>&#13;
-			<y>401.0</y>&#13;
-		</state>&#13;
-		<state id="22" name="q22">&#13;
-			<x>1128.0</x>&#13;
-			<y>300.0</y>&#13;
-		</state>&#13;
-		<state id="23" name="q23">&#13;
-			<x>1177.0</x>&#13;
-			<y>404.0</y>&#13;
-			<final/>&#13;
-		</state>&#13;
-		<!--The list of transitions.-->&#13;
-		<transition>&#13;
-			<from>0</from>&#13;
-			<to>1</to>&#13;
-			<read>#</read>&#13;
-			<write>#</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>13</from>&#13;
-			<to>16</to>&#13;
-			<read>$</read>&#13;
-			<write>$</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>19</from>&#13;
-			<to>20</to>&#13;
-			<read>$</read>&#13;
-			<write>$</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>16</from>&#13;
-			<to>11</to>&#13;
-			<read>N</read>&#13;
-			<write>N</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>16</from>&#13;
-			<to>11</to>&#13;
-			<read>P</read>&#13;
-			<write>P</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>11</from>&#13;
-			<to>17</to>&#13;
-			<read>#</read>&#13;
-			<write>#</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>3</from>&#13;
-			<to>7</to>&#13;
-			<read/>&#13;
-			<write>$</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>17</from>&#13;
-			<to>18</to>&#13;
-			<read>P</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>17</from>&#13;
-			<to>19</to>&#13;
-			<read>N</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>2</from>&#13;
-			<to>3</to>&#13;
-			<read/>&#13;
-			<write>1</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>14</from>&#13;
-			<to>15</to>&#13;
-			<read/>&#13;
-			<write>1</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>21</from>&#13;
-			<to>23</to>&#13;
-			<read>$</read>&#13;
-			<write>-</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>15</from>&#13;
-			<to>13</to>&#13;
-			<read>Y</read>&#13;
-			<write>Y</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>20</from>&#13;
-			<to>22</to>&#13;
-			<read/>&#13;
-			<write/>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>9</from>&#13;
-			<to>11</to>&#13;
-			<read>-</read>&#13;
-			<write>N</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>4</from>&#13;
-			<to>5</to>&#13;
-			<read/>&#13;
-			<write/>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>8</from>&#13;
-			<to>10</to>&#13;
-			<read/>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>16</from>&#13;
-			<to>16</to>&#13;
-			<read>Y</read>&#13;
-			<write>1</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>9</from>&#13;
-			<to>11</to>&#13;
-			<read>+</read>&#13;
-			<write>P</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>12</from>&#13;
-			<to>13</to>&#13;
-			<read>+</read>&#13;
-			<write>+</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>12</from>&#13;
-			<to>13</to>&#13;
-			<read>-</read>&#13;
-			<write>-</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>18</from>&#13;
-			<to>18</to>&#13;
-			<read>X</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>19</from>&#13;
-			<to>19</to>&#13;
-			<read>X</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>20</from>&#13;
-			<to>21</to>&#13;
-			<read>1</read>&#13;
-			<write>1</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>22</from>&#13;
-			<to>23</to>&#13;
-			<read>$</read>&#13;
-			<write>+</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>13</from>&#13;
-			<to>14</to>&#13;
-			<read>1</read>&#13;
-			<write>Y</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>6</from>&#13;
-			<to>8</to>&#13;
-			<read>1</read>&#13;
-			<write>1</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>7</from>&#13;
-			<to>9</to>&#13;
-			<read/>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>18</from>&#13;
-			<to>18</to>&#13;
-			<read>1</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>19</from>&#13;
-			<to>19</to>&#13;
-			<read>1</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>1</from>&#13;
-			<to>4</to>&#13;
-			<read>-</read>&#13;
-			<write>-</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>10</from>&#13;
-			<to>11</to>&#13;
-			<read>-</read>&#13;
-			<write>P</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>7</from>&#13;
-			<to>7</to>&#13;
-			<read>#</read>&#13;
-			<write>#</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>7</from>&#13;
-			<to>7</to>&#13;
-			<read>$</read>&#13;
-			<write>$</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>16</from>&#13;
-			<to>16</to>&#13;
-			<read>X</read>&#13;
-			<write>X</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>7</from>&#13;
-			<to>7</to>&#13;
-			<read>+</read>&#13;
-			<write>+</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>15</from>&#13;
-			<to>15</to>&#13;
-			<read>1</read>&#13;
-			<write>1</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>17</from>&#13;
-			<to>17</to>&#13;
-			<read>X</read>&#13;
-			<write>X</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>16</from>&#13;
-			<to>16</to>&#13;
-			<read>-</read>&#13;
-			<write>-</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>17</from>&#13;
-			<to>17</to>&#13;
-			<read>#</read>&#13;
-			<write>#</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>15</from>&#13;
-			<to>15</to>&#13;
-			<read>$</read>&#13;
-			<write>$</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>7</from>&#13;
-			<to>7</to>&#13;
-			<read>-</read>&#13;
-			<write>-</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>7</from>&#13;
-			<to>7</to>&#13;
-			<read>1</read>&#13;
-			<write>1</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>8</from>&#13;
-			<to>8</to>&#13;
-			<read>#</read>&#13;
-			<write>#</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>16</from>&#13;
-			<to>16</to>&#13;
-			<read>+</read>&#13;
-			<write>+</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>16</from>&#13;
-			<to>16</to>&#13;
-			<read>#</read>&#13;
-			<write>#</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>8</from>&#13;
-			<to>8</to>&#13;
-			<read>$</read>&#13;
-			<write>$</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>8</from>&#13;
-			<to>8</to>&#13;
-			<read>+</read>&#13;
-			<write>+</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>8</from>&#13;
-			<to>8</to>&#13;
-			<read>-</read>&#13;
-			<write>-</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>8</from>&#13;
-			<to>8</to>&#13;
-			<read>1</read>&#13;
-			<write>1</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>16</from>&#13;
-			<to>16</to>&#13;
-			<read>1</read>&#13;
-			<write>1</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>10</from>&#13;
-			<to>11</to>&#13;
-			<read>+</read>&#13;
-			<write>N</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>6</from>&#13;
-			<to>7</to>&#13;
-			<read>-</read>&#13;
-			<write>+</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>11</from>&#13;
-			<to>12</to>&#13;
-			<read>1</read>&#13;
-			<write>X</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>0</from>&#13;
-			<to>0</to>&#13;
-			<read>-</read>&#13;
-			<write>-</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>0</from>&#13;
-			<to>0</to>&#13;
-			<read>+</read>&#13;
-			<write>+</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>0</from>&#13;
-			<to>0</to>&#13;
-			<read>1</read>&#13;
-			<write>1</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>2</from>&#13;
-			<to>2</to>&#13;
-			<read>1</read>&#13;
-			<write>1</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>14</from>&#13;
-			<to>14</to>&#13;
-			<read>1</read>&#13;
-			<write>1</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>4</from>&#13;
-			<to>4</to>&#13;
-			<read>1</read>&#13;
-			<write>1</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>11</from>&#13;
-			<to>11</to>&#13;
-			<read>X</read>&#13;
-			<write>X</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>12</from>&#13;
-			<to>12</to>&#13;
-			<read>#</read>&#13;
-			<write>#</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>12</from>&#13;
-			<to>12</to>&#13;
-			<read>1</read>&#13;
-			<write>1</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>14</from>&#13;
-			<to>14</to>&#13;
-			<read>$</read>&#13;
-			<write>$</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>5</from>&#13;
-			<to>6</to>&#13;
-			<read>1</read>&#13;
-			<write>$</write>&#13;
-			<move>L</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>18</from>&#13;
-			<to>18</to>&#13;
-			<read>#</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>19</from>&#13;
-			<to>19</to>&#13;
-			<read>#</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>1</from>&#13;
-			<to>2</to>&#13;
-			<read>+</read>&#13;
-			<write>+</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>18</from>&#13;
-			<to>18</to>&#13;
-			<read>+</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>19</from>&#13;
-			<to>19</to>&#13;
-			<read>+</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>18</from>&#13;
-			<to>18</to>&#13;
-			<read>-</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>19</from>&#13;
-			<to>19</to>&#13;
-			<read>-</read>&#13;
-			<write/>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-		<transition>&#13;
-			<from>18</from>&#13;
-			<to>23</to>&#13;
-			<read>$</read>&#13;
-			<write>+</write>&#13;
-			<move>R</move>&#13;
-		</transition>&#13;
-	</automaton>&#13;
+<?xml version='1.0' encoding='UTF-8'?>
+<structure>
+	<type>turing</type>
+	<tapes>3</tapes><automaton>
+		
+		<state id="0" name="q0">
+			<x>67.0</x>
+			<y>322.0</y>
+			<initial />
+		</state>
+		<state id="1" name="q1">
+			<x>162.0</x>
+			<y>322.0</y>
+		</state>
+		<state id="2" name="q2">
+			<x>253.0</x>
+			<y>240.0</y>
+		</state>
+		<state id="3" name="q3">
+			<x>368.0</x>
+			<y>239.0</y>
+		</state>
+		<state id="4" name="q4">
+			<x>251.0</x>
+			<y>357.0</y>
+		</state>
+		<state id="5" name="q5">
+			<x>340.0</x>
+			<y>360.0</y>
+		</state>
+		<state id="6" name="q6">
+			<x>435.0</x>
+			<y>381.0</y>
+		</state>
+		<state id="7" name="q7">
+			<x>494.0</x>
+			<y>234.0</y>
+		</state>
+		<state id="8" name="q8">
+			<x>520.0</x>
+			<y>448.0</y>
+		</state>
+		<state id="9" name="q9">
+			<x>608.0</x>
+			<y>286.0</y>
+		</state>
+		<state id="10" name="q10">
+			<x>611.0</x>
+			<y>372.0</y>
+		</state>
+		<state id="11" name="q11">
+			<x>704.0</x>
+			<y>323.0</y>
+		</state>
+		<state id="12" name="q12">
+			<x>787.0</x>
+			<y>246.0</y>
+		</state>
+		<state id="13" name="q13">
+			<x>876.0</x>
+			<y>246.0</y>
+		</state>
+		<state id="14" name="q14">
+			<x>890.0</x>
+			<y>67.0</y>
+		</state>
+		<state id="15" name="q15">
+			<x>1002.0</x>
+			<y>103.0</y>
+		</state>
+		<state id="16" name="q16">
+			<x>1047.0</x>
+			<y>269.0</y>
+		</state>
+		<state id="17" name="q17">
+			<x>794.0</x>
+			<y>445.0</y>
+		</state>
+		<state id="18" name="q18">
+			<x>931.0</x>
+			<y>588.0</y>
+		</state>
+		<state id="19" name="q19">
+			<x>895.0</x>
+			<y>456.0</y>
+		</state>
+		<state id="20" name="q20">
+			<x>985.0</x>
+			<y>395.0</y>
+		</state>
+		<state id="21" name="q21">
+			<x>1074.0</x>
+			<y>401.0</y>
+		</state>
+		<state id="22" name="q22">
+			<x>1128.0</x>
+			<y>300.0</y>
+		</state>
+		<state id="23" name="q23">
+			<x>1177.0</x>
+			<y>404.0</y>
+			<final />
+		</state>
+		
+		<transition>
+			<from>0</from>
+			<to>1</to>
+			<read>#</read>
+			<write>#</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>13</from>
+			<to>16</to>
+			<read>$</read>
+			<write>$</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>19</from>
+			<to>20</to>
+			<read>$</read>
+			<write>$</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>16</from>
+			<to>11</to>
+			<read>N</read>
+			<write>N</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>16</from>
+			<to>11</to>
+			<read>P</read>
+			<write>P</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>11</from>
+			<to>17</to>
+			<read>#</read>
+			<write>#</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>3</from>
+			<to>7</to>
+			<read />
+			<write>$</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>17</from>
+			<to>18</to>
+			<read>P</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>17</from>
+			<to>19</to>
+			<read>N</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>2</from>
+			<to>3</to>
+			<read />
+			<write>1</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>14</from>
+			<to>15</to>
+			<read />
+			<write>1</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>21</from>
+			<to>23</to>
+			<read>$</read>
+			<write>-</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>15</from>
+			<to>13</to>
+			<read>Y</read>
+			<write>Y</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>20</from>
+			<to>22</to>
+			<read />
+			<write />
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>9</from>
+			<to>11</to>
+			<read>-</read>
+			<write>N</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>4</from>
+			<to>5</to>
+			<read />
+			<write />
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>8</from>
+			<to>10</to>
+			<read />
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>16</from>
+			<to>16</to>
+			<read>Y</read>
+			<write>1</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>9</from>
+			<to>11</to>
+			<read>+</read>
+			<write>P</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>12</from>
+			<to>13</to>
+			<read>+</read>
+			<write>+</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>12</from>
+			<to>13</to>
+			<read>-</read>
+			<write>-</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>18</from>
+			<to>18</to>
+			<read>X</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>19</from>
+			<to>19</to>
+			<read>X</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>20</from>
+			<to>21</to>
+			<read>1</read>
+			<write>1</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>22</from>
+			<to>23</to>
+			<read>$</read>
+			<write>+</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>13</from>
+			<to>14</to>
+			<read>1</read>
+			<write>Y</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>6</from>
+			<to>8</to>
+			<read>1</read>
+			<write>1</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>7</from>
+			<to>9</to>
+			<read />
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>18</from>
+			<to>18</to>
+			<read>1</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>19</from>
+			<to>19</to>
+			<read>1</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>1</from>
+			<to>4</to>
+			<read>-</read>
+			<write>-</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>10</from>
+			<to>11</to>
+			<read>-</read>
+			<write>P</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>7</from>
+			<to>7</to>
+			<read>#</read>
+			<write>#</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>7</from>
+			<to>7</to>
+			<read>$</read>
+			<write>$</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>16</from>
+			<to>16</to>
+			<read>X</read>
+			<write>X</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>7</from>
+			<to>7</to>
+			<read>+</read>
+			<write>+</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>15</from>
+			<to>15</to>
+			<read>1</read>
+			<write>1</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>17</from>
+			<to>17</to>
+			<read>X</read>
+			<write>X</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>16</from>
+			<to>16</to>
+			<read>-</read>
+			<write>-</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>17</from>
+			<to>17</to>
+			<read>#</read>
+			<write>#</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>15</from>
+			<to>15</to>
+			<read>$</read>
+			<write>$</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>7</from>
+			<to>7</to>
+			<read>-</read>
+			<write>-</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>7</from>
+			<to>7</to>
+			<read>1</read>
+			<write>1</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>8</from>
+			<to>8</to>
+			<read>#</read>
+			<write>#</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>16</from>
+			<to>16</to>
+			<read>+</read>
+			<write>+</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>16</from>
+			<to>16</to>
+			<read>#</read>
+			<write>#</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>8</from>
+			<to>8</to>
+			<read>$</read>
+			<write>$</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>8</from>
+			<to>8</to>
+			<read>+</read>
+			<write>+</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>8</from>
+			<to>8</to>
+			<read>-</read>
+			<write>-</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>8</from>
+			<to>8</to>
+			<read>1</read>
+			<write>1</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>16</from>
+			<to>16</to>
+			<read>1</read>
+			<write>1</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>10</from>
+			<to>11</to>
+			<read>+</read>
+			<write>N</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>6</from>
+			<to>7</to>
+			<read>-</read>
+			<write>+</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>11</from>
+			<to>12</to>
+			<read>1</read>
+			<write>X</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>0</from>
+			<to>0</to>
+			<read>-</read>
+			<write>-</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>0</from>
+			<to>0</to>
+			<read>+</read>
+			<write>+</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>0</from>
+			<to>0</to>
+			<read>1</read>
+			<write>1</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>2</from>
+			<to>2</to>
+			<read>1</read>
+			<write>1</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>14</from>
+			<to>14</to>
+			<read>1</read>
+			<write>1</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>4</from>
+			<to>4</to>
+			<read>1</read>
+			<write>1</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>11</from>
+			<to>11</to>
+			<read>X</read>
+			<write>X</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>12</from>
+			<to>12</to>
+			<read>#</read>
+			<write>#</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>12</from>
+			<to>12</to>
+			<read>1</read>
+			<write>1</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>14</from>
+			<to>14</to>
+			<read>$</read>
+			<write>$</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>5</from>
+			<to>6</to>
+			<read>1</read>
+			<write>$</write>
+			<move>L</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>18</from>
+			<to>18</to>
+			<read>#</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>19</from>
+			<to>19</to>
+			<read>#</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>1</from>
+			<to>2</to>
+			<read>+</read>
+			<write>+</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>18</from>
+			<to>18</to>
+			<read>+</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>19</from>
+			<to>19</to>
+			<read>+</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>18</from>
+			<to>18</to>
+			<read>-</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>19</from>
+			<to>19</to>
+			<read>-</read>
+			<write />
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+		<transition>
+			<from>18</from>
+			<to>23</to>
+			<read>$</read>
+			<write>+</write>
+			<move>R</move>
+		<read tape="2" /><write tape="2" /><move tape="2">S</move><read tape="3" /><write tape="3" /><move tape="3">S</move></transition>
+	</automaton>
 </structure>
